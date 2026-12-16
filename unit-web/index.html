@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>課程導覽首頁</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+      background-color: #f3f5f9;
+      color: #1f2937;
+      min-height: 100vh;
+      padding: 48px 20px;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      color: #111827;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1rem;
+      color: #6b7280;
+    }
+
+    /* 卡片網格核心設定 */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .nav-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-decoration: none;
+      background-color: #ffffff;
+      border-radius: 16px;
+      padding: 24px;
+      border: 1px solid #e5e7eb;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      color: inherit;
+    }
+
+    .nav-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(37, 99, 235, 0.12);
+      border-color: #93c5fd;
+    }
+
+    .card-badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    /* 單元 3 藍色標籤 */
+    .badge-unit3 {
+      background-color: #dbeafe;
+      color: #1d4ed8;
+    }
+
+    /* 單元 4 綠色標籤 */
+    .badge-unit4 {
+      background-color: #d1fae5;
+      color: #047857;
+    }
+
+    .card-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 8px;
+    }
+
+    .card-desc {
+      font-size: 0.92rem;
+      color: #6b7280;
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+
+    .card-action {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: #2563eb;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .nav-card:hover .card-action {
+      color: #1d4ed8;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>單元導覽首頁</h1>
+      <p>請點選下方卡片進入對應的學習頁面</p>
+    </header>
+
+    <section class="card-grid">
+      <a href="3-1.html" class="nav-card">
+        <div>
+          <span class="card-badge badge-unit3">第三單元</span>
+          <h2 class="card-title">3-1 單元頁面</h2>
+          <p class="card-desc">點擊進入 3-1 單元內容與互動練習。</p>
+        </div>
+        <span class="card-action">前往頁面 →</span>
+      </a>
+
+      <a href="3-2.html" class="nav-card">
+        <div>
+          <span class="card-badge badge-unit3">第三單元</span>
+          <h2 class="card-title">3-2 單元頁面</h2>
+          <p class="card-desc">點擊進入 3-2 單元內容與互動練習。</p>
+        </div>
+        <span class="card-action">前往頁面 →</span>
+      </a>
+
+      <a href="4-1.html" class="nav-card">
+        <div>
+          <span class="card-badge badge-unit4">第四單元</span>
+          <h2 class="card-title">4-1 單元頁面</h2>
+          <p class="card-desc">點擊進入 4-1 單元內容與互動練習。</p>
+        </div>
+        <span class="card-action">前往頁面 →</span>
+      </a>
+
+      <a href="4-2.html" class="nav-card">
+        <div>
+          <span class="card-badge badge-unit4">第四單元</span>
+          <h2 class="card-title">4-2 單元頁面</h2>
+          <p class="card-desc">點擊進入 4-2 單元內容與互動練習。</p>
+        </div>
+        <span class="card-action">前往頁面 →</span>
+      </a>
+
+      <a href="4-3.html" class="nav-card">
+        <div>
+          <span class="card-badge badge-unit4">第四單元</span>
+          <h2 class="card-title">4-3 單元頁面</h2>
+          <p class="card-desc">點擊進入 4-3 單元內容與互動練習。</p>
+        </div>
+        <span class="card-action">前往頁面 →</span>
+      </a>
+    </section>
+  </main>
+</body>
+</html>
